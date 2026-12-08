@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-08T12:50:14+01:00",
+ "updated": "2026-12-08T23:50:13+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "questions",
  "records": 3,
  "rows": [
   {
-   "_id": "questions0",
-   "q": "Background is high; I don't fully understand the cause or how to reduce it",
    "ask": "Rebecca / Claude",
-   "date": "23.06.2026",
+   "_id": "questions0",
+   "answer": "→ test blocking, antibody dilution, autofluorescence separately",
    "topic": "Staining — background",
-   "status": "open",
-   "answer": "→ test blocking, antibody dilution, autofluorescence separately"
+   "date": "23.06.2026",
+   "q": "Background is high; I don't fully understand the cause or how to reduce it",
+   "status": "open"
   },
   {
-   "ask": "Kellner training",
-   "q": "How STED differs from confocal & what the depletion laser does",
-   "_id": "questions1",
-   "date": "23.06.2026",
-   "answer": "",
    "status": "researching",
-   "topic": "STED principle"
+   "q": "How STED differs from confocal & what the depletion laser does",
+   "date": "23.06.2026",
+   "_id": "questions1",
+   "ask": "Kellner training",
+   "topic": "STED principle",
+   "answer": ""
   },
   {
    "q": "we already staiend the confocal training plate with anti-gfp ckicken and scn2a now also with ki67 is it problem that 2 times staining?",
-   "topic": "Staining",
-   "date": "09.07.2026",
    "ask": "Rebecca",
-   "_id": "rmre4viezxf1q"
+   "_id": "rmre4viezxf1q",
+   "date": "09.07.2026",
+   "topic": "Staining"
   }
  ]
 }
