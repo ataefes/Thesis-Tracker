@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-13T03:21:17+01:00",
+ "updated": "2026-12-13T17:19:35+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "experiments",
  "records": 4,
  "rows": [
   {
    "_id": "rms542ws0e6h7",
-   "line": "WTC CAAX · F1",
-   "result": "Only WTC CAAX survived clearly; F1 possibly survived. All other wells failed — kept temporarily for visual assessment only.",
-   "problem": "Batch largely lost. Likely cause: coating AND medium changed in the same split (see Methodology Insights).",
+   "batch": "",
    "type": "NPC differentiation",
-   "did": "Survival check on the previous NPC generation batch.",
-   "date": "28.07.26",
    "file": "",
+   "line": "WTC CAAX · F1",
+   "did": "Survival check on the previous NPC generation batch.",
+   "problem": "Batch largely lost. Likely cause: coating AND medium changed in the same split (see Methodology Insights).",
+   "date": "28.07.26",
+   "result": "Only WTC CAAX survived clearly; F1 possibly survived. All other wells failed — kept temporarily for visual assessment only."
+  },
+  {
+   "problem": "Same suspected cause: simultaneous coating + medium change during splitting.",
+   "did": "Assessed the organoid plates started 23.06 and discarded them.",
+   "date": "27.07.26",
+   "_id": "rms542ws0yki3",
+   "file": "",
+   "type": "Organoid maintenance",
+   "line": "WTC · D1 · Nr1",
+   "result": "Discarded — severe dissociation: cells detached and scattered far from the organoid core.",
    "batch": ""
   },
   {
-   "batch": "",
-   "result": "Discarded — severe dissociation: cells detached and scattered far from the organoid core.",
-   "type": "Organoid maintenance",
-   "line": "WTC · D1 · Nr1",
-   "did": "Assessed the organoid plates started 23.06 and discarded them.",
-   "file": "",
-   "problem": "Same suspected cause: simultaneous coating + medium change during splitting.",
-   "date": "27.07.26",
-   "_id": "rms542ws0yki3"
-  },
-  {
-   "problem": "",
-   "date": "28.07.26",
-   "file": "",
    "result": "Done.",
-   "type": "Maintenance",
+   "date": "28.07.26",
    "_id": "rms542ws0pggn",
+   "problem": "",
    "batch": "",
    "did": "Media change for all of Andrea’s iPSC lines.",
+   "type": "Maintenance",
+   "file": "",
    "line": "Andrea's iPSC lines"
   },
   {
    "_id": "rms542ws0wrhq",
    "date": "28.07.26",
-   "result": "In progress.",
-   "file": "",
-   "did": "Started reviewing past lab protocols and the major experimental steps, as groundwork for the methods presentation.",
    "batch": "",
-   "line": "",
+   "did": "Started reviewing past lab protocols and the major experimental steps, as groundwork for the methods presentation.",
+   "result": "In progress.",
    "problem": "",
-   "type": "Thesis writing"
+   "type": "Thesis writing",
+   "file": "",
+   "line": ""
   }
  ]
 }
