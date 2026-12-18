@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-17T23:46:01+01:00",
+ "updated": "2026-12-18T02:52:10+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "coatings",
  "records": 1,
  "rows": [
   {
-   "line": "",
    "label": "",
-   "note": "",
    "_id": "rms4plin1zpc0",
-   "stepDone": {
-    "0": "28.07.2026"
-   },
    "format": "6",
+   "runId": "",
    "archived": false,
    "map": {
-    "B3": "coated",
-    "A2": "seeded",
-    "B1": "coated",
     "A1": "seeded",
-    "B2": "coated",
-    "A3": "seeded"
+    "B3": "coated",
+    "B1": "coated",
+    "A3": "seeded",
+    "A2": "seeded",
+    "B2": "coated"
    },
-   "runId": "",
-   "date": "28.07.2026",
    "matrix": "Matrigel",
+   "line": "",
+   "date": "28.07.2026",
    "content": {
+    "A1": {
+     "line": "1 rap",
+     "proto": "npc_diff"
+    },
     "A2": {
      "line": "hps"
     },
     "A3": {
      "line": "has"
-    },
-    "A1": {
-     "line": "1 rap",
-     "proto": "npc_diff"
     }
+   },
+   "note": "",
+   "stepDone": {
+    "0": "28.07.2026"
    }
   }
  ]
