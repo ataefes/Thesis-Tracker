@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-18T15:23:03+01:00",
+ "updated": "2026-12-18T20:06:59+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "reading",
  "records": 3,
  "rows": [
   {
    "topic": "ACO protocol / basis of the system",
-   "_id": "reading0",
-   "takeaway": "",
+   "section": "",
    "prio": "high",
    "source": "[Cappello lab — ACO method paper]",
-   "section": "",
-   "read": "no"
-  },
-  {
    "takeaway": "",
    "read": "no",
-   "prio": "high",
-   "source": "[DCHS1 / FAT4 — cortical development]",
-   "_id": "reading1",
-   "section": "",
-   "topic": "Gene function, migration, PCP"
+   "_id": "reading0"
   },
   {
+   "prio": "high",
+   "source": "[DCHS1 / FAT4 — cortical development]",
+   "topic": "Gene function, migration, PCP",
+   "_id": "reading1",
+   "read": "no",
+   "section": "",
+   "takeaway": ""
+  },
+  {
+   "read": "no",
+   "_id": "reading2",
    "prio": "medium",
    "section": "",
-   "topic": "Ca imaging analysis approach",
    "takeaway": "",
-   "source": "[Calcium imaging in organoids — review]",
-   "_id": "reading2",
-   "read": "no"
+   "topic": "Ca imaging analysis approach",
+   "source": "[Calcium imaging in organoids — review]"
   }
  ]
 }
