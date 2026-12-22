@@ -1,208 +1,208 @@
 {
- "updated": "2026-12-22T10:48:07+01:00",
+ "updated": "2026-12-22T18:19:22+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "reagents",
  "records": 20,
  "rows": [
   {
+   "stock": "yes",
    "conc": "complete after mixing",
+   "company": "STEMCELL Technologies",
    "note": "iPSC maintenance — no prep beyond mixing supplement.",
    "storage": "4 °C / −20 °C supp.",
-   "stock": "yes",
-   "company": "STEMCELL Technologies",
    "_id": "reag0",
    "cat": "Medium",
    "name": "mTeSR Plus (basal + 5× supp.)"
   },
   {
-   "stock": "yes",
-   "name": "Accutase",
    "company": "—",
-   "_id": "reag1",
+   "name": "Accutase",
+   "stock": "yes",
    "storage": "−20 °C / 4 °C aliquot",
+   "note": "Single-cell dissociation (passaging, EB/NPC).",
    "cat": "Dissociation",
-   "conc": "ready-to-use",
-   "note": "Single-cell dissociation (passaging, EB/NPC)."
+   "_id": "reag1",
+   "conc": "ready-to-use"
   },
   {
    "name": "DMEM/F12",
    "stock": "yes",
-   "_id": "reag2",
-   "conc": "1×",
    "note": "Base for FFM / NIM / NPC media.",
+   "_id": "reag2",
    "cat": "Basal",
    "company": "—",
+   "conc": "1×",
    "storage": "4 °C"
   },
   {
-   "cat": "Supplement",
+   "name": "MEM-NEAA (100×)",
+   "stock": "yes",
+   "storage": "4 °C",
    "note": "1:100 in FFM / NIM.",
-   "conc": "100×",
+   "cat": "Supplement",
    "_id": "reag3",
    "company": "—",
-   "storage": "4 °C",
-   "name": "MEM-NEAA (100×)",
-   "stock": "yes"
-  },
-  {
-   "storage": "4 °C / −20 °C",
-   "name": "GlutaMAX (100×)",
-   "company": "—",
-   "cat": "Supplement",
-   "_id": "reag4",
-   "stock": "yes",
-   "note": "1:100.",
    "conc": "100×"
   },
   {
+   "name": "GlutaMAX (100×)",
+   "note": "1:100.",
+   "_id": "reag4",
    "cat": "Supplement",
-   "name": "N2 Supplement (100×)",
+   "storage": "4 °C / −20 °C",
+   "conc": "100×",
+   "stock": "yes",
+   "company": "—"
+  },
+  {
+   "note": "1:100 in NIM / NPC.",
    "storage": "−20 °C",
+   "company": "—",
+   "conc": "100×",
+   "cat": "Supplement",
    "_id": "reag5",
    "stock": "yes",
-   "note": "1:100 in NIM / NPC.",
-   "company": "—",
-   "conc": "100×"
+   "name": "N2 Supplement (100×)"
   },
   {
-   "cat": "Supplement",
-   "storage": "−20 °C",
-   "company": "—",
-   "conc": "50×",
    "note": "1:50 in NPC medium.",
    "stock": "yes",
+   "conc": "50×",
+   "company": "—",
    "name": "B-27 (50×, no vitamin A)",
-   "_id": "reag6"
-  },
-  {
-   "name": "KnockOut Serum Replacement (KSR)",
-   "company": "—",
-   "_id": "reag7",
-   "storage": "−20 °C",
-   "stock": "yes",
-   "conc": "—",
    "cat": "Supplement",
-   "note": "1:5 in FFM."
-  },
-  {
-   "company": "—",
-   "stock": "yes",
-   "cat": "Supplement",
-   "name": "Antibiotic-Antimycotic (100×)",
-   "storage": "−20 °C",
-   "_id": "reag8",
-   "note": "1:100.",
-   "conc": "100×"
-  },
-  {
-   "company": "—",
-   "conc": "stock (≈100 µg/mL)",
-   "note": "1:1000 fresh in FFM / NIM.",
-   "stock": "yes",
-   "_id": "reag9",
-   "storage": "−20 °C aliquot",
-   "name": "Noggin",
-   "cat": "Growth factor"
-  },
-  {
-   "company": "—",
-   "note": "1:500 fresh in NPC medium.",
-   "stock": "yes",
-   "conc": "stock",
-   "cat": "Growth factor",
-   "storage": "−20 °C aliquot",
-   "_id": "reag10",
-   "name": "FGF2 (bFGF)"
-  },
-  {
-   "company": "—",
-   "storage": "−80 °C aliquot",
-   "note": "1:1000 fresh; also coating.",
-   "cat": "Matrix / GF",
-   "conc": "stock",
-   "_id": "reag11",
-   "name": "Laminin",
-   "stock": "yes"
-  },
-  {
-   "conc": "stock",
-   "note": "1:1000 in NIM.",
-   "stock": "yes",
-   "_id": "reag12",
-   "company": "—",
-   "name": "Heparin",
-   "cat": "Supplement",
+   "_id": "reag6",
    "storage": "−20 °C"
   },
   {
-   "storage": "4 °C",
+   "_id": "reag7",
+   "cat": "Supplement",
+   "name": "KnockOut Serum Replacement (KSR)",
+   "conc": "—",
+   "storage": "−20 °C",
+   "note": "1:5 in FFM.",
+   "company": "—",
+   "stock": "yes"
+  },
+  {
+   "note": "1:100.",
+   "conc": "100×",
+   "name": "Antibiotic-Antimycotic (100×)",
+   "storage": "−20 °C",
    "stock": "yes",
    "cat": "Supplement",
-   "name": "β-mercaptoethanol",
+   "_id": "reag8",
+   "company": "—"
+  },
+  {
+   "note": "1:1000 fresh in FFM / NIM.",
+   "stock": "yes",
    "company": "—",
+   "conc": "stock (≈100 µg/mL)",
+   "storage": "−20 °C aliquot",
+   "cat": "Growth factor",
+   "_id": "reag9",
+   "name": "Noggin"
+  },
+  {
+   "storage": "−20 °C aliquot",
+   "stock": "yes",
+   "name": "FGF2 (bFGF)",
+   "_id": "reag10",
+   "cat": "Growth factor",
+   "company": "—",
+   "conc": "stock",
+   "note": "1:500 fresh in NPC medium."
+  },
+  {
+   "note": "1:1000 fresh; also coating.",
+   "company": "—",
+   "stock": "yes",
+   "storage": "−80 °C aliquot",
+   "conc": "stock",
+   "name": "Laminin",
+   "cat": "Matrix / GF",
+   "_id": "reag11"
+  },
+  {
+   "name": "Heparin",
+   "_id": "reag12",
+   "cat": "Supplement",
+   "company": "—",
+   "conc": "stock",
+   "stock": "yes",
+   "storage": "−20 °C",
+   "note": "1:1000 in NIM."
+  },
+  {
+   "storage": "4 °C",
    "_id": "reag13",
    "conc": "stock",
-   "note": "1:1000 in FFM."
+   "cat": "Supplement",
+   "company": "—",
+   "note": "1:1000 in FFM.",
+   "stock": "yes",
+   "name": "β-mercaptoethanol"
   },
   {
-   "note": "1:1000 (10 µM) on thaw/split day.",
    "_id": "reag14",
-   "company": "—",
+   "cat": "Small molecule",
    "conc": "10 mM stock",
    "storage": "−20 °C",
-   "name": "ROCK inhibitor (Y-27632)",
-   "stock": "yes",
-   "cat": "Small molecule"
-  },
-  {
-   "storage": "−20 °C / 4 °C",
-   "cat": "Coating",
-   "name": "Poly-L-ornithine (PLO)",
+   "note": "1:1000 (10 µM) on thaw/split day.",
    "company": "—",
    "stock": "yes",
-   "conc": "—",
+   "name": "ROCK inhibitor (Y-27632)"
+  },
+  {
+   "name": "Poly-L-ornithine (PLO)",
+   "storage": "−20 °C / 4 °C",
+   "stock": "yes",
+   "company": "—",
+   "note": "NPC plate coating (with laminin).",
+   "cat": "Coating",
    "_id": "reag15",
-   "note": "NPC plate coating (with laminin)."
+   "conc": "—"
   },
   {
    "storage": "RT / 4 °C",
-   "stock": "yes",
-   "cat": "Buffer",
+   "conc": "1×",
    "company": "—",
-   "name": "DPBS",
-   "_id": "reag16",
    "note": "Washes.",
-   "conc": "1×"
+   "cat": "Buffer",
+   "_id": "reag16",
+   "stock": "yes",
+   "name": "DPBS"
   },
   {
-   "company": "—",
-   "stock": "yes",
-   "cat": "Fixative",
    "name": "PFA 4%",
-   "storage": "4 °C / −20 °C",
+   "stock": "yes",
+   "note": "Fixation 15–20 min RT.",
+   "company": "—",
    "conc": "4%",
    "_id": "reag17",
-   "note": "Fixation 15–20 min RT."
+   "cat": "Fixative",
+   "storage": "4 °C / −20 °C"
   },
   {
-   "cat": "Detergent",
-   "stock": "yes",
    "name": "Triton X-100",
-   "storage": "RT",
    "company": "—",
-   "conc": "stock",
+   "stock": "yes",
+   "storage": "RT",
+   "note": "0.3% permeabilisation.",
    "_id": "reag18",
-   "note": "0.3% permeabilisation."
+   "cat": "Detergent",
+   "conc": "stock"
   },
   {
    "note": "1:1000 nuclear counterstain.",
-   "company": "—",
    "conc": "stock",
-   "_id": "reag19",
-   "stock": "yes",
-   "storage": "−20 °C dark",
+   "company": "—",
    "name": "DAPI",
-   "cat": "Stain"
+   "stock": "yes",
+   "cat": "Stain",
+   "_id": "reag19",
+   "storage": "−20 °C dark"
   }
  ]
 }
