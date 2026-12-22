@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-21T22:50:25+01:00",
+ "updated": "2026-12-22T03:57:03+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "supervisor",
  "records": 2,
  "rows": [
   {
-   "link": "",
-   "done": false,
-   "_id": "rmssy1qvckw8k",
+   "text": "Look into litterature and presentation so to know what and why you are doing? What is the research question/ hypothesis? What esperiments we perform in order to answer those question.  Do a Presetnation about that.",
    "priority": "normal",
+   "done": false,
    "duration": "",
    "by": "Rebecca",
    "deadline": "18.08.2026",
-   "text": "Look into litterature and presentation so to know what and why you are doing? What is the research question/ hypothesis? What esperiments we perform in order to answer those question.  Do a Presetnation about that.",
-   "draft": false,
+   "_id": "rmssy1qvckw8k",
    "detail": "",
-   "at": 1786711756872
+   "draft": false,
+   "at": 1786711756872,
+   "link": ""
   },
   {
-   "at": 1785404978798,
+   "link": "s:imaging",
+   "_id": "rms7c0ygenv1z",
    "duration": "",
    "priority": "high",
-   "text": "remove your Data from the MICA. Transfer it to your hard drive. Make sure it got transferred and afterards delete it form the MICA",
    "by": "Rebecca",
    "done": true,
-   "_id": "rms7c0ygenv1z",
-   "link": "s:imaging",
-   "draft": false,
    "detail": "",
+   "text": "remove your Data from the MICA. Transfer it to your hard drive. Make sure it got transferred and afterards delete it form the MICA",
+   "at": 1785404978798,
+   "draft": false,
    "deadline": ""
   }
  ]
