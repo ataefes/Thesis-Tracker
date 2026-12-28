@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-28T03:49:31+01:00",
+ "updated": "2026-12-28T11:38:45+01:00",
  "source_updateTime": "2026-10-30T06:49:47.695813Z",
  "table": "experiments",
  "records": 4,
  "rows": [
   {
-   "_id": "rms542ws0e6h7",
-   "type": "NPC differentiation",
+   "file": "",
    "did": "Survival check on the previous NPC generation batch.",
    "date": "28.07.26",
+   "type": "NPC differentiation",
+   "_id": "rms542ws0e6h7",
    "result": "Only WTC CAAX survived clearly; F1 possibly survived. All other wells failed — kept temporarily for visual assessment only.",
-   "batch": "",
+   "line": "WTC CAAX · F1",
    "problem": "Batch largely lost. Likely cause: coating AND medium changed in the same split (see Methodology Insights).",
-   "file": "",
-   "line": "WTC CAAX · F1"
+   "batch": ""
   },
   {
-   "problem": "Same suspected cause: simultaneous coating + medium change during splitting.",
    "line": "WTC · D1 · Nr1",
-   "file": "",
    "batch": "",
-   "date": "27.07.26",
    "_id": "rms542ws0yki3",
+   "type": "Organoid maintenance",
    "did": "Assessed the organoid plates started 23.06 and discarded them.",
    "result": "Discarded — severe dissociation: cells detached and scattered far from the organoid core.",
-   "type": "Organoid maintenance"
+   "file": "",
+   "problem": "Same suspected cause: simultaneous coating + medium change during splitting.",
+   "date": "27.07.26"
   },
   {
-   "date": "28.07.26",
    "type": "Maintenance",
-   "result": "Done.",
-   "batch": "",
-   "line": "Andrea's iPSC lines",
    "_id": "rms542ws0pggn",
-   "did": "Media change for all of Andrea’s iPSC lines.",
+   "date": "28.07.26",
+   "problem": "",
    "file": "",
-   "problem": ""
+   "line": "Andrea's iPSC lines",
+   "batch": "",
+   "did": "Media change for all of Andrea’s iPSC lines.",
+   "result": "Done."
   },
   {
-   "type": "Thesis writing",
-   "problem": "",
-   "did": "Started reviewing past lab protocols and the major experimental steps, as groundwork for the methods presentation.",
-   "date": "28.07.26",
    "_id": "rms542ws0wrhq",
+   "problem": "",
+   "line": "",
+   "result": "In progress.",
+   "type": "Thesis writing",
+   "did": "Started reviewing past lab protocols and the major experimental steps, as groundwork for the methods presentation.",
    "batch": "",
    "file": "",
-   "result": "In progress.",
-   "line": ""
+   "date": "28.07.26"
   }
  ]
 }
